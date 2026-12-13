@@ -5,7 +5,7 @@ import java.util.Scanner;
  * @author Juan Castillo, Emilio Gonzalez.
  * @version 1.0
  */
-public class Ejercicio02 {
+public class Ejercicio02_FibonacciPrimos {
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
         int lim, a = 0, b = 1, fib = 1, numrs = 2, contP = 1;
