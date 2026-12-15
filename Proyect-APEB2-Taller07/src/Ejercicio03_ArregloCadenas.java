@@ -19,7 +19,7 @@ public class Ejercicio03_ArregloCadenas {
         System.out.print("Cuantas marcas desea registrar??: ");
         int n = tcl.nextInt();
         tcl.nextLine();
-        String[] marcas = new String[n];
+        String marcas[] = new String[n];
         while (posicion < n) {
             System.out.print("Ingrese la marca: ");
             String marca = tcl.nextLine();

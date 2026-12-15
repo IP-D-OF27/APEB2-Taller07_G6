@@ -21,8 +21,8 @@
  */
 public class Ejercicio05_Promedio {
     public static void main(String[] args) {
-        double[] promedios = {10, 10, 9.1, 7, 6.1, 4, 8};
-        String[] estudiantes = {"Kimberly Gonzalez", "Mark Hogan", "Teresa Martinez",
+        double promedios[] = {10, 10, 9.1, 7, 6.1, 4, 8};
+        String estudiantes[] = {"Kimberly Gonzalez", "Mark Hogan", "Teresa Martinez",
             "Julia Johnson", "Mark Cook", "Jennifer Manning", "Juan Vasquez"};
         for (int i = 0; i < 7; i++) {
             String cualitativo;

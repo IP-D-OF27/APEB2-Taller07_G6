@@ -15,7 +15,7 @@
  */
 public class Ejercicio07_Estadisticas {
     public static void main(String[] args) {
-        double[] notas = new double[24];
+        double notas[] = new double[24];
         double suma = 0;
         int posMejor = 0, posPeor = 0;
         for (int i = 0; i < 24; i++) {
