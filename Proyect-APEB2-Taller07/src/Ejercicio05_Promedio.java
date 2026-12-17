@@ -24,28 +24,30 @@ public class Ejercicio05_Promedio {
         double promedios[] = {10, 10, 9.1, 7, 6.1, 4, 8};
         String estudiantes[] = {"Kimberly Gonzalez", "Mark Hogan", "Teresa Martinez",
             "Julia Johnson", "Mark Cook", "Jennifer Manning", "Juan Vasquez"};
-        for (int i = 0; i < 7; i++) {
+        System.out.println("NOMBRE ESTUDIANTE\tPROMEDIO \t CUALITATIVO");
+        for (int i = 0; i < estudiantes.length; i++) {
             String cualitativo;
             if (promedios[i] >= 9) {
-                cualitativo = "Promedio Sobresaliente";
+                cualitativo = "Sobresaliente";
             } else if (promedios[i] >= 6) {
-                cualitativo = "Promedio Bueno";
+                cualitativo = "Bueno";
             } else {
-                cualitativo = "Promedio Regular";
+                cualitativo = "Regular";
             }
-            System.out.println(estudiantes[i] + " promedio: " + promedios[i] + " promedio cualitativo " + cualitativo);
+            System.out.println(estudiantes[i] + "\tPromedio: " + promedios[i] + " \t"+ cualitativo+"\t");
         }
     }
 }
 /***
  * EVIDENCIA DEL RUN:
  * run:
-    Kimberly Gonzalez promedio: 10.0 promedio cualitativo Promedio Sobresaliente
-    Mark Hogan promedio: 10.0 promedio cualitativo Promedio Sobresaliente
-    Teresa Martinez promedio: 9.1 promedio cualitativo Promedio Sobresaliente
-    Julia Johnson promedio: 7.0 promedio cualitativo Promedio Bueno
-    Mark Cook promedio: 6.1 promedio cualitativo Promedio Bueno
-    Jennifer Manning promedio: 4.0 promedio cualitativo Promedio Regular
-    Juan Vasquez promedio: 8.0 promedio cualitativo Promedio Bueno
+    Kimberly Gonzalez promedio: 10.0 Promedio Sobresaliente
+    Mark Hogan promedio: 10.0 Promedio Sobresaliente
+    Teresa Martinez promedio: 9.1 Promedio Sobresaliente
+    Julia Johnson promedio: 7.0 Promedio Bueno
+    Mark Cook promedio: 6.1 Promedio Bueno
+    Jennifer Manning promedio: 4.0 Promedio Regular
+    Juan Vasquez promedio: 8.0 Promedio Bueno
     BUILD SUCCESSFUL (total time: 0 seconds)
+
  */

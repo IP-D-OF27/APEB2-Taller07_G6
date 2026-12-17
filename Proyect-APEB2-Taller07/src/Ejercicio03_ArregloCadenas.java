@@ -12,54 +12,47 @@
  * @version 1.0
  */
 import java.util.Scanner;
+import java.util.Arrays;
 public class Ejercicio03_ArregloCadenas {
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
-        int posicion = 0;
+        int tamano;
         System.out.print("Cuantas marcas desea registrar??: ");
-        int n = tcl.nextInt();
-        tcl.nextLine();
-        String marcas[] = new String[n];
-        while (posicion < n) {
-            System.out.print("Ingrese la marca: ");
-            String marca = tcl.nextLine();
-            if (marca.isEmpty()) {
-                System.out.println("No puede estar vacio: ");
-                marca = tcl.nextLine();
+        tamano = tcl.nextInt();
+        String marca;
+        String marcas[] = new String[tamano];
+        for (int i = 0; i < marcas.length; i++) {
+            while (true) {
+                System.out.print("Deme marca: ");
+                marca = tcl.next();
+                char inicia = marca.charAt(0);
+                if (inicia != 'A' && inicia != 'C' && inicia != 'T') {
+                    break;
+                } else {
+                    System.out.println("No se aceptan marcas que inicien con A, C o T");
+                }
             }
-            char inicial = marca.charAt(0);
-            if (inicial == 'A' || inicial == 'a' || inicial == 'C' || inicial == 'c' || inicial == 'T' || inicial == 't') {
-                System.out.println("Las marcas con A, C o T no se contabilizan. Intente otra");
-            } else {
-                marcas[posicion] = marca;
-                posicion++;
-            }
+            marcas[i] = marca;
         }
-        System.out.println("Marcas ingresadas:");
-        for (int i = 0; i < n; i++) {
-            System.out.println((i + 1) + ". " + marcas[i]);
-        }
+        System.out.println("Marcas Validas: " + Arrays.toString(marcas));
     }
 }
 /**
  * *
  * EVIDENCIA DEL RUN: 
  * run:
-    Cuantas marcas desea registrar??: 5
-    Ingrese la marca: Toyota
-    Las marcas con A, C o T no se contabilizan. Intente otra
-    Ingrese la marca: KFC
-    Ingrese la marca: Supermaxi
-    Ingrese la marca: Iphone
-    Ingrese la marca: Apple
-    Las marcas con A, C o T no se contabilizan. Intente otra
-    Ingrese la marca: Panasonic
-    Ingrese la marca: McDonalds
-    Marcas ingresadas:
-    1. KFC
-    2. Supermaxi
-    3. Iphone
-    4. Panasonic
-    5. McDonalds
-    BUILD SUCCESSFUL (total time: 1 minute 28 seconds)
+    Cuantas marcas desea registrar??: 5 
+    Deme marca: Toyota
+    No se aceptan marcas que inicien con A, C o T
+    Deme marca: Casio
+    No se aceptan marcas que inicien con A, C o T
+    Deme marca: Kia
+    Deme marca: McDonalds
+    Deme marca: Supermaxi
+    Deme marca: Apple
+    No se aceptan marcas que inicien con A, C o T
+    Deme marca: Samsung
+    Deme marca: Mitsubishi
+    Marcas Validas: [Kia, McDonalds, Supermaxi, Samsung, Mitsubishi]
+    BUILD SUCCESSFUL (total time: 46 seconds)
  */

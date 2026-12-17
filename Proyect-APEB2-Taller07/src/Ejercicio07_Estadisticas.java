@@ -37,7 +37,7 @@ public class Ejercicio07_Estadisticas {
             }
         }
         System.out.println("Estudiantes debajo del promedio");
-        for (int i = 0; i < 10; i++) {
+        for (int i = 0; i < 24; i++) {
             if (notas[i] < promedio) {
                 System.out.printf("Estudiante %d: %.2f%n", (i + 1), notas[i]);
             }
