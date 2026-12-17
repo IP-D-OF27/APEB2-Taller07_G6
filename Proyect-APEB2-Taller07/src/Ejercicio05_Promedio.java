@@ -41,13 +41,14 @@ public class Ejercicio05_Promedio {
 /***
  * EVIDENCIA DEL RUN:
  * run:
-    Kimberly Gonzalez promedio: 10.0 Promedio Sobresaliente
-    Mark Hogan promedio: 10.0 Promedio Sobresaliente
-    Teresa Martinez promedio: 9.1 Promedio Sobresaliente
-    Julia Johnson promedio: 7.0 Promedio Bueno
-    Mark Cook promedio: 6.1 Promedio Bueno
-    Jennifer Manning promedio: 4.0 Promedio Regular
-    Juan Vasquez promedio: 8.0 Promedio Bueno
-    BUILD SUCCESSFUL (total time: 0 seconds)
+    NOMBRE ESTUDIANTE	PROMEDIO 	 CUALITATIVO
+Kimberly Gonzalez	Promedio: 10.0 	Sobresaliente	
+Mark Hogan	Promedio: 10.0 	Sobresaliente	
+Teresa Martinez	Promedio: 9.1 	Sobresaliente	
+Julia Johnson	Promedio: 7.0 	Bueno	
+Mark Cook	Promedio: 6.1 	Bueno	
+Jennifer Manning	Promedio: 4.0 	Regular	
+Juan Vasquez	Promedio: 8.0 	Bueno	
+BUILD SUCCESSFUL (total time: 1 second)
 
  */
