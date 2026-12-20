@@ -18,7 +18,7 @@ public class Ejercicio07_Estadisticas {
         double notas[] = new double[24];
         double suma = 0;
         int posMejor = 0, posPeor = 0;
-        for (int i = 0; i < 24; i++) {
+        for (int i = 0; i < notas.length; i++) {
             notas[i] = Math.random() * 10;
             suma += notas[i];
             if (notas[i] > notas[posMejor]) {
@@ -28,16 +28,16 @@ public class Ejercicio07_Estadisticas {
                 posPeor = i;
             }
         }
-        double promedio = suma / 24;
+        double promedio = suma / notas.length;
         System.out.printf("Promedio Ciclo del paralelo C: %.2f%n", promedio);
         System.out.println("Estudiantes encima del promedio");
-        for (int i = 0; i < 24; i++) {
+        for (int i = 0; i < notas.length; i++) {
             if (notas[i] > promedio) {
                 System.out.printf("Estudiante %d: %.2f%n", (i + 1), notas[i]);
             }
         }
         System.out.println("Estudiantes debajo del promedio");
-        for (int i = 0; i < 24; i++) {
+        for (int i = 0; i < notas.length; i++) {
             if (notas[i] < promedio) {
                 System.out.printf("Estudiante %d: %.2f%n", (i + 1), notas[i]);
             }
