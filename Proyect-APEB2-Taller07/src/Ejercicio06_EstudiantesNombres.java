@@ -18,38 +18,37 @@ import java.util.Scanner;
  */
 public class Ejercicio06_EstudiantesNombres {
     public static void main(String[] args) {
-     Scanner entrada = new Scanner(System.in);
+        Scanner entrada = new Scanner(System.in);
         String[] estudiantes = {"Kimberly", "Hogan", "Teresa", "Luis", "Mark", "Jennifer", "Alcides"};
-        int nombres = 7;
         boolean bandera = true;
         String inicial;
-        while(bandera){
+        while (bandera) {
             System.out.println("Ingrese una letra: ");
             inicial = entrada.nextLine();
             char letraUsuario = inicial.charAt(0);
-            for (int i = 0; i < nombres; i++) {
+            for (int i = 0; i < estudiantes.length; i++) {
                 char primeraLetra = estudiantes[i].charAt(0);
-                if(letraUsuario == primeraLetra){
+                if (letraUsuario == primeraLetra) {
                     bandera = false;
-                }   
-            }              
+                    break;
+                }
             }
- }
+        }
+    }
 }
-
 /***
  * EVIDENCIA DEL RUN:
- * Ingrese una letra: 
- * X
- * Ingrese una letra: 
- * U
- * Ingrese una letra: 
- * Ñ
- * Ingrese una letra: 
- * Ñ
- * Ingrese una letra: 
- * V
- * Ingrese una letra: 
- * T
- * BUILD SUCCESSFUL (total time: 15 seconds)
+Ingrese una letra: 
+X
+Ingrese una letra: 
+Ñ
+Ingrese una letra: 
+Q
+Ingrese una letra: 
+R
+Ingrese una letra: 
+G
+Ingrese una letra: 
+T
+BUILD SUCCESSFUL (total time: 15 seconds)
  */
